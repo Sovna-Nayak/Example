@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Mail } from 'lucide-react';
 import { Button } from './ui/button';
 import { Input } from './ui/input';
-import { toast } from './ui/use-toast';
+import { toast } from '../hooks/use-toast';
 
 const Newsletter = () => {
   const [email, setEmail] = useState('');
